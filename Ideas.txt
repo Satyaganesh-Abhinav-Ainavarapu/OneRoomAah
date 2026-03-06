@@ -1,0 +1,33 @@
+2. Activity Buddy Finder
+Many students want to play sports but lack partners.
+An app where students post:
+“Need badminton partner 7 pm”
+“Looking for gym buddy”
+“Football practice today”
+Matchmaking for activities.
+
+
+
+
+
+
+
+Campus AI Helpdesk Chatbot
+Students constantly ask the same questions:
+“Where is block SJT?”
+“When is course add/drop deadline?”
+Train a chatbot using campus handbook + FAQs.
+
+
+
+Mess Food suggestion 
+
+
+hostel booking ai
+
+
+
+
+
+
+Browser Link:     http://127.0.0.1:8000/        http://127.0.0.1:8000/docs
